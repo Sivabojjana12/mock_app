@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Patient Dashboard — Jessica Taylor</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">MyHealth</div>
+      <nav>
+        <ul>
+          <li class="active">Dashboard</li>
+          <li>Patients</li>
+          <li>Reports</li>
+          <li>Settings</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="search">Search</div>
+        <div class="user">Admin</div>
+      </header>
+
+      <section class="content">
+        <div class="patient-overview">
+          <div class="patient-card">
+            <img id="patient-photo" src="" alt="Jessica photo" />
+            <div class="patient-info">
+              <h1 id="patient-name">Jessica Taylor</h1>
+              <p id="patient-meta">Age · Gender · ID</p>
+              <div class="patient-actions">
+                <button id="btn-message">Message</button>
+                <button id="btn-edit">Edit</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="vitals">
+            <div class="vital">
+              <label>Blood Pressure</label>
+              <div id="bp-current">—</div>
+            </div>
+            <div class="vital">
+              <label>Heart Rate</label>
+              <div id="hr-current">—</div>
+            </div>
+            <div class="vital">
+              <label>Weight</label>
+              <div id="wt-current">—</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-panel">
+          <h2>Blood Pressure (yearly)</h2>
+          <canvas id="bpChart" width="800" height="300"></canvas>
+        </div>
+
+        <div class="notes-panel">
+          <h3>Notes</h3>
+          <div id="notes">Loading notes…</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

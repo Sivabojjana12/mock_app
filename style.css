@@ -1,0 +1,54 @@
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --shadow: 0 6px 18px rgba(18, 23, 50, 0.06);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+}
+
+.app{display:flex;min-height:100vh}
+.sidebar{
+  width:220px;
+  background:linear-gradient(180deg,#0f172a,#0b1220);
+  color:#fff;
+  padding:24px;
+}
+.sidebar .logo{font-weight:700;margin-bottom:24px}
+.sidebar nav ul{list-style:none;padding:0;margin:0}
+.sidebar nav li{padding:10px 8px;border-radius:8px;cursor:pointer;opacity:0.9}
+.sidebar nav li.active{background:rgba(255,255,255,0.06)}
+
+.main{flex:1;padding:20px 28px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.content{display:grid;grid-template-columns:1fr;gap:18px}
+
+/* patient card */
+.patient-overview{display:flex;justify-content:space-between;gap:20px}
+.patient-card{
+  display:flex;align-items:center;background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow);
+  width:65%;
+}
+#patient-photo{width:90px;height:90px;border-radius:10px;object-fit:cover;margin-right:16px;background:#eee}
+.patient-info h1{margin:0;font-size:20px}
+.patient-info p{color:var(--muted);margin:6px 0}
+.patient-actions button{margin-right:8px;padding:6px 10px;border-radius:8px;border:1px solid #e6e9ef;background:transparent;cursor:pointer}
+
+/* vitals */
+.vitals{display:flex;gap:12px;align-items:center}
+.vital{background:var(--card);padding:12px;border-radius:10px;box-shadow:var(--shadow);min-width:120px}
+.vital label{font-size:12px;color:var(--muted)}
+.vital div{font-size:18px;font-weight:600}
+
+/* chart panel */
+.chart-panel{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+.notes-panel{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
